@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap');
+
+  body {
+    background-color: #eef2f7;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    font-family: 'Nunito', sans-serif;
+  }
+
+  .visual-grammar-container {
+    width: 100%;
+    max-width: 1100px;
+    overflow-x: auto; /* Scroll horizontal en móvil */
+  }
+
+  .visual-table {
+    width: 100%;
+    min-width: 850px; /* Ancho mínimo para que no se deforme */
+    border-collapse: separate;
+    border-spacing: 0 12px;
+  }
+
+  /* --- CABECERAS (Color Vino Unificado) --- */
+  .visual-table th {
+    text-align: left;
+    padding: 12px 10px;
+    font-size: 0.85em;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    vertical-align: top;
+    color: #884ea0; /* Color Vino/Morado de la imagen */
+  }
+
+  .head-main { display: block; font-weight: 800; font-size: 1.1em; margin-bottom: 4px; }
+  .head-sub { display: block; font-size: 0.85em; font-weight: 600; color: #aab7b8; text-transform: none; }
+
+  /* --- ESTILOS DE FILAS (TARJETAS) --- */
+  .card-row td {
+    background: #fff;
+    padding: 18px 15px;
+    vertical-align: middle;
+    border-top: 3px solid transparent;
+    border-bottom: 3px solid transparent;
+    transition: all 0.25s ease-in-out;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.04);
+    font-size: 0.95em;
+    color: #333;
+  }
+
+  /* Borde izquierdo Morado */
+  .card-row td:first-child {
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    border-left: 6px solid #884ea0;
+    font-weight: 800;
+  }
+  .card-row td:last-child {
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    background-color: #fafafa;
+    border-left: 1px solid #eee;
+  }
+
+  /* --- ESTILOS DE TEXTO --- */
+  .verb-text {
+    color: #333; /* Texto negro/gris oscuro como en la imagen */
+    font-weight: 700;
+  }
+  
+  .subject-text { font-weight: 600; color: #555; }
+  
+  .full-answer {
+    font-weight: 600;
+    color: #2c3e50;
+    line-height: 1.4;
+  }
+
+  /* --- INTERACTIVIDAD --- */
+  .card-row:hover td {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 15px rgba(136, 78, 160, 0.1); /* Sombra morada */
+    border-top-color: #f4ecf7;
+    border-bottom-color: #f4ecf7;
+  }
+
+  /* Highlight de la respuesta */
+  .card-row:hover td:last-child {
+    background-color: #fef9e7;
+    color: #000;
+  }
+
+</style>
+</head>
+<body>
+
+<div class="visual-grammar-container">
+
+  <table class="visual-table">
+    <thead>
+      <tr>
+        <th>
+          <span class="head-main">Wh-Question</span>
+          <span class="head-sub">partículas interrogativas</span>
+        </th>
+        <th>
+          <span class="head-main">Verb</span>
+          <span class="head-sub">verbo principal</span>
+        </th>
+        <th>
+          <span class="head-main">Subject</span>
+          <span class="head-sub">sujeto</span>
+        </th>
+        <th>
+          <span class="head-main">Complement</span>
+          <span class="head-sub">objeto</span>
+        </th>
+        <th>
+          <span class="head-main">Answer</span>
+          <span class="head-sub">respuesta</span>
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      
+      <tr class="card-row">
+        <td>Where</td>
+        <td><span class="verb-text">are</span></td>
+        <td><span class="subject-text">you</span></td>
+        <td>from?</td>
+        <td>
+          <span class="full-answer">I'm from Stuttgart</span>
+        </td>
+      </tr>
+
+      <tr class="card-row">
+        <td>What</td>
+        <td><span class="verb-text">is</span></td>
+        <td><span class="subject-text">your name?</span></td>
+        <td></td>
+        <td>
+          <span class="full-answer">My name is Peter</span>
+        </td>
+      </tr>
+
+      <tr class="card-row">
+        <td>How</td>
+        <td><span class="verb-text">are</span></td>
+        <td><span class="subject-text">Pat and Sue?</span></td> <td></td>
+        <td>
+          <span class="full-answer">They are fine</span>
+        </td>
+      </tr>
+
+    </tbody>
+  </table>
+
+</div>
+
+</body>
+</html>
